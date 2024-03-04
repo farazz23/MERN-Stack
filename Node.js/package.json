@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node httpmodule.js",
-    "dev": "nodemon httpmodule"
+    "start": "node init && node httpmodule.js",
+    "dev": "node init && nodemon httpmodule"
   },
   "keywords": [
     "nodejs",
